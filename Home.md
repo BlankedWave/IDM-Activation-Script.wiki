@@ -171,8 +171,8 @@ If the script does not work properly:
 
 If you need help or have questions, feel free to reach out:
 
-📧 **Email:** [aqil2401@gmail.com](mailto:aqil2401@gmail.com)
-🌐 **Website:** [blankedwave.github.io](https://blankedwave.github.io/)
+* 📧 **Email:** [aqil2401@gmail.com](mailto:aqil2401@gmail.com)
+* 🌐 **Website:** [blankedwave.github.io](https://blankedwave.github.io/)
 
 ---
 
