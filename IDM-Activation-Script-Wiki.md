@@ -57,8 +57,6 @@ Download and install **Internet Download Manager** before running the script.
 2. Search for **Command Prompt**
 3. Right-click and select **Run as Administrator**
 
-![Step 2](image)
-
 ---
 
 ## 3️⃣ Choose an Option
@@ -67,8 +65,6 @@ Run the script and select one of the following options:
 
 * **[1] Activate IDM**
 * **[2] Freeze Trial Nag Screen**
-
-![Step 3](image)
 
 ---
 
@@ -82,8 +78,6 @@ If you selected **[1] Activate**, press:
 
 This will start the **force activation process**.
 
-![Step 4](image)
-
 ---
 
 ## 5️⃣ Freeze Trial Mode
@@ -94,15 +88,11 @@ If you selected **[2] Freeze Trial**, the script will:
 * Download several **test files**
 * Verify that **IDM is functioning properly**
 
-![Step 5](image)
-
 ---
 
 ## 6️⃣ Done!
 
 🎉 **Activation / Trial Freeze completed successfully.**
-
-![Step 6](image)
 
 ---
 
