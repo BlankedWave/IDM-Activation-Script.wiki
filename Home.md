@@ -162,8 +162,8 @@ If the script does not work properly:
 
 # 🌐 Additional Resources
 
-* **Website:** [https://www.blankedwave.github.io/](https://www.blankedwave.github.io)
-* **Documentation:** [[Wiki Home](GitHub Wiki)](https://github.com/BlankedWave/IDM-Activation-Script/wiki)
+* **Website:** [blankedwave](https://www.blankedwave.github.io)
+* **Documentation:** [Wiki Home](https://github.com/BlankedWave/IDM-Activation-Script/wiki)
 
 ---
 
@@ -171,8 +171,8 @@ If the script does not work properly:
 
 If you need help or have questions, feel free to reach out:
 
-📧 **Email:** [[aqil2401@gmail.com](mailto:aqil2401@gmail.com)](mailto:aqil2401@gmail.com)
-🌐 **Website:** [https://www.blankedwave.github.io/](https://www.blankedwave.github.io)
+📧 **Email:** [aqil2401@gmail.com](mailto:aqil2401@gmail.com)
+🌐 **Website:** [blankedwave.github.io](https://blankedwave.github.io/)
 
 ---
 
