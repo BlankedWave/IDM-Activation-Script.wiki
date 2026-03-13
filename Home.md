@@ -164,7 +164,6 @@ If the script does not work properly:
 
 * **Website:** [https://www.blankedwave.github.io/](https://www.blankedwave.github.io)
 * **Documentation:** [[Wiki Home](GitHub Wiki)](https://github.com/BlankedWave/IDM-Activation-Script/wiki)
-* **Repository:** [[GitHub Repository](https://github.com/BlankedWave)](https://github.com/BlankedWave)
 
 ---
 
@@ -177,4 +176,4 @@ If you need help or have questions, feel free to reach out:
 
 ---
 
-*This project is maintained by the **IDM Activation Script Team**. For updates and more information, visit the [[GitHub Repository](https://github.com/BlankedWave/IDM-Activation-Script/)](https://github.com/BlankedWave/IDM-Activation-Script/).*
+*This project is maintained by the **IDM Activation Script Team**. For updates and more information, visit the [GitHub Repository](https://github.com/BlankedWave/IDM-Activation-Script/).*
